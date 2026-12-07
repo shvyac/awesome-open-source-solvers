@@ -46,13 +46,13 @@
 FEniCSx/DOLFINx と PETSc を基盤とする、構造力学・熱伝導解析向けの Python 有限要素ワークフロー。研究者、スクリプト、AI エージェントが共通のモデル・結果インタフェースを利用でき、再現可能な例題とパラメータ解析を備える。
 
 - https://haoming-luo.github.io/agentfem/
-- https://github.com/haoming-luo/agentfem ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/haoming-luo/agentfem?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/haoming-luo/agentfem?style=flat)
+- https://github.com/haoming-luo/agentfem ![GitHub stars](https://img.shields.io/github/stars/haoming-luo/agentfem?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/haoming-luo/agentfem?style=flat)
 
 ### QF Solver
 構造力学向けのオープンソース Python FEM ソルバ。静的・動的解析、モーダル法、一部の非線形定式化に対応し、数値検証資料と技術ドキュメントを備える（Apache-2.0、ドキュメントは主にフランス語）。
 
 - https://qfsolver.org/
-- https://github.com/emptiesvoid-cloud/QF_solver ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/emptiesvoid-cloud/QF_solver?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/emptiesvoid-cloud/QF_solver?style=flat)
+- https://github.com/emptiesvoid-cloud/QF_solver ![GitHub stars](https://img.shields.io/github/stars/emptiesvoid-cloud/QF_solver?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/emptiesvoid-cloud/QF_solver?style=flat)
 
 ### MFEM
 高次手法・GPU/HPC・研究向け離散化（Galerkin、DG、混合、DPG）のための軽量でスケーラブルな C++ FEM ツールボックス。
@@ -64,7 +64,7 @@ FEniCSx/DOLFINx と PETSc を基盤とする、構造力学・熱伝導解析向
 Abaqus 風のオープンソース 3D 構造 FEM（ccx ソルバ + cgx）。FreeCAD FEM や PrePoMax GUI と広く併用。
 
 - https://www.dhondt.de/
-- https://github.com/Dhondtguido/CalculiX ![GitHub stars](https://img.shields.io/github/stars/Dhondtguido/CalculiX?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Dhondtguido/CalculiX?style=flat)
+- https://github.com/Dhondtguido/CalculiX ![GitHub stars](https://img.shields.io/github/stars/Dhondtguido/CalculiX?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Dhondtguido/CalculiX?style=flat)
 - https://github.com/calculix
 
 ### Code_Aster
@@ -77,7 +77,7 @@ EDF の産業向け構造力学／マルチフィジックス FEM スイート�
 流体・固体・電磁・熱および連成問題向けのオープンなマルチフィジックス FEM。GUI と並列ソルバあり。
 
 - https://www.elmerfem.org/
-- https://github.com/ElmerCSC/elmerfem ![GitHub stars](https://img.shields.io/github/stars/ElmerCSC/elmerfem?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ElmerCSC/elmerfem?style=flat)
+- https://github.com/ElmerCSC/elmerfem ![GitHub stars](https://img.shields.io/github/stars/ElmerCSC/elmerfem?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ElmerCSC/elmerfem?style=flat)
 
 ### FreeFEM / SfePy / Firedrake / scikit-fem
 カスタム物理や研究向けに、DSL または Python インタフェースを持つ PDE/FEM プラットフォーム。
@@ -98,15 +98,15 @@ libMesh 上のマルチフィジックス環境（MOOSE）。GetDP は連成 FEM
 大規模非線形構造（FrontISTR）；Nastran 風解析（MYSTRAN）；生体力学の非線形 FEM（FEBio）；Netgen + NGSolve FEM プラットフォーム。
 
 - https://www.frontistr.com/ — https://gitlab.com/FrontISTR-Commons/FrontISTR （主開発。GitHub はミラー）
-- https://mystran.com/ — https://github.com/dr-bill-c/MYSTRAN ![GitHub stars](https://img.shields.io/github/stars/dr-bill-c/MYSTRAN?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/dr-bill-c/MYSTRAN?style=flat)
+- https://mystran.com/ — https://github.com/MystranSolver/MYSTRANSolver ![GitHub stars](https://img.shields.io/github/stars/MystranSolver/MYSTRANSolver?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/MystranSolver/MYSTRANSolver?style=flat)
 - https://febio.org/ — https://github.com/febiosoftware/FEBio ![GitHub stars](https://img.shields.io/github/stars/febiosoftware/FEBio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F08%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/febiosoftware/FEBio?style=flat)
 - https://ngsolve.org/ — https://github.com/NGSolve/ngsolve ![GitHub stars](https://img.shields.io/github/stars/NGSolve/ngsolve?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/NGSolve/ngsolve?style=flat)
 
 ### Gridap.jl / JAX-FEM
 数式に近い高水準 API で線形・非線形・マルチフィジックス PDE を記述できる Julia の FEM ツールボックス（Gridap.jl）、逆設計やトポロジー最適化向けに JAX 上で GPU 加速された微分可能 FEM（JAX-FEM）。
 
-- https://gridap.github.io/Gridap.jl/stable/ — https://github.com/gridap/Gridap.jl ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/gridap/Gridap.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/gridap/Gridap.jl?style=flat)
-- https://deepmodeling.github.io/jax-fem/ — https://github.com/deepmodeling/jax-fem ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/deepmodeling/jax-fem?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/deepmodeling/jax-fem?style=flat)
+- https://gridap.github.io/Gridap.jl/stable/ — https://github.com/gridap/Gridap.jl ![GitHub stars](https://img.shields.io/github/stars/gridap/Gridap.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/gridap/Gridap.jl?style=flat)
+- https://deepmodeling.github.io/jax-fem/ — https://github.com/deepmodeling/jax-fem ![GitHub stars](https://img.shields.io/github/stars/deepmodeling/jax-fem?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/deepmodeling/jax-fem?style=flat)
 
 ### Kratos Multiphysics
 並列マルチディシプリン・シミュレーション向けの BSD ライセンス C++/Python フレームワーク — 構造・流体・DEM・FSI・最適化アプリケーション。
@@ -150,7 +150,7 @@ libMesh 上のマルチフィジックス環境（MOOSE）。GetDP は連成 FEM
 有限体積・有限要素・格子ボルツマンによる流体ソルバ。
 
 ### OpenFOAM
-最も広く使われるオープンソース CFD ツールボックス — 非圧縮／圧縮流れ、伝熱、多相、反応。大きな生態系。OpenCFD 版の最新は v2606（2026年6月）。同版のリポジトリは 2025年11月に gitlab.com/openfoam へ移転。
+最も広く使われるオープンソース CFD ツールボックス — 非圧縮／圧縮流れ、伝熱、多相、反応。大きな生態系。OpenCFD 版の最新は v2606（2026年6月）。同版のリポジトリは 2025年11月に gitlab.com/openfoam へ移転。OpenFOAM Foundation 版の最新は OpenFOAM 14（2026年7月）。
 
 - https://www.openfoam.com/ — https://gitlab.com/openfoam
 - https://openfoam.org/
@@ -185,7 +185,7 @@ libMesh 上のマルチフィジックス環境（MOOSE）。GetDP は連成 FEM
 NIST の火災駆動流れ CFD。Smokeview 可視化付き。
 
 - https://pages.nist.gov/fds-smv/
-- https://github.com/firemodels/fds ![GitHub stars](https://img.shields.io/github/stars/firemodels/fds?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/firemodels/fds?style=flat)
+- https://github.com/firemodels/fds ![GitHub stars](https://img.shields.io/github/stars/firemodels/fds?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/firemodels/fds?style=flat)
 
 ### Code_Saturne / Nek5000 / nekRS
 EDF 産業向け CFD（Code_Saturne）；スペクトル要素 CFD（Nek5000 / nekRS）。
@@ -198,7 +198,13 @@ EDF 産業向け CFD（Code_Saturne）；スペクトル要素 CFD（Nek5000 / n
 物理ベース ML 向けの GPU 加速・微分可能な Python CFD — 圧縮性／多相の有限体積法（JAX-Fluids）、JAX / NVIDIA Warp 上の格子ボルツマン法（XLB）。
 
 - https://github.com/tumaer/JAXFLUIDS ![GitHub stars](https://img.shields.io/github/stars/tumaer/JAXFLUIDS?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F03%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tumaer/JAXFLUIDS?style=flat)
-- https://github.com/Autodesk/XLB ![GitHub stars](https://img.shields.io/github/stars/Autodesk/XLB?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F01%2F12-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Autodesk/XLB?style=flat)
+- https://github.com/Autodesk/XLB ![GitHub stars](https://img.shields.io/github/stars/Autodesk/XLB?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Autodesk/XLB?style=flat)
+
+### MFC / Trixi.jl
+GPU 対応のエクサスケール圧縮性混相流ソルバ（Fortran、MIT。MFC）。双曲型保存則向けの適応高次不連続ガレルキン法フレームワーク（Julia、MIT。Trixi.jl）。
+
+- https://mflowcode.github.io/ — https://github.com/MFlowCode/MFC ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/MFlowCode/MFC?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/MFlowCode/MFC?style=flat)
+- https://trixi-framework.github.io/ — https://github.com/trixi-framework/Trixi.jl ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/trixi-framework/Trixi.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/trixi-framework/Trixi.jl?style=flat)
 
 ---
 
@@ -217,32 +223,32 @@ EDF 産業向け CFD（Code_Saturne）；スペクトル要素 CFD（Nek5000 / n
 
 - https://www.mbdyn.org/ — https://public.gitlab.polimi.it/DAER/mbdyn
 - https://github.com/simbody/simbody ![GitHub stars](https://img.shields.io/github/stars/simbody/simbody?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/simbody/simbody?style=flat)
-- https://github.com/jgerstmayr/EXUDYN ![GitHub stars](https://img.shields.io/github/stars/jgerstmayr/EXUDYN?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgerstmayr/EXUDYN?style=flat)
+- https://github.com/jgerstmayr/EXUDYN ![GitHub stars](https://img.shields.io/github/stars/jgerstmayr/EXUDYN?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgerstmayr/EXUDYN?style=flat)
 
 ### OpenSim / Pinocchio / Drake
 筋骨格ダイナミクス（OpenSim）；ロボティクス向け高速剛体ダイナミクス（Pinocchio）；ダイナミクス付きロボティクス／制御（Drake）。
 
 - https://opensim.stanford.edu/ — https://github.com/opensim-org
 - https://github.com/stack-of-tasks/pinocchio ![GitHub stars](https://img.shields.io/github/stars/stack-of-tasks/pinocchio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/stack-of-tasks/pinocchio?style=flat)
-- https://drake.mit.edu/ — https://github.com/RobotLocomotion/drake ![GitHub stars](https://img.shields.io/github/stars/RobotLocomotion/drake?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F15-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/RobotLocomotion/drake?style=flat)
+- https://drake.mit.edu/ — https://github.com/RobotLocomotion/drake ![GitHub stars](https://img.shields.io/github/stars/RobotLocomotion/drake?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/RobotLocomotion/drake?style=flat)
 
 ### MuJoCo
 Google DeepMind の Multi-Joint dynamics with Contact — ロボティクス・生体力学・強化学習向けの高速・高精度な剛体／接触物理エンジン（Apache-2.0。MJX や MuJoCo Warp で GPU/JAX 対応）。
 
 - https://mujoco.org/
-- https://github.com/google-deepmind/mujoco ![GitHub stars](https://img.shields.io/github/stars/google-deepmind/mujoco?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/google-deepmind/mujoco?style=flat)
+- https://github.com/google-deepmind/mujoco ![GitHub stars](https://img.shields.io/github/stars/google-deepmind/mujoco?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/google-deepmind/mujoco?style=flat)
 
 ### Newton
 NVIDIA Warp 上に構築された、ロボティクス・シミュレーション研究向けの GPU 加速・微分可能な物理エンジン（Apache-2.0）。Disney Research・Google DeepMind・NVIDIA が Linux Foundation に寄贈し、MuJoCo Warp をソルバの一つとして統合（2026年3月に 1.0）。
 
 - https://newton-physics.github.io/newton/stable/
-- https://github.com/newton-physics/newton ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/newton-physics/newton?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/newton-physics/newton?style=flat)
+- https://github.com/newton-physics/newton ![GitHub stars](https://img.shields.io/github/stars/newton-physics/newton?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F11-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/newton-physics/newton?style=flat)
 
 ### Siconos
 非平滑力学系 — 剛体マルチボディの片側接触・衝突・クーロン摩擦（C++ / Python）。すき間付きスライダ・クランクのチュートリアルがあり、ピストンスラップや関節すき間の検討に使える。
 
 - https://nonsmooth.gricad-pages.univ-grenoble-alpes.fr/siconos/
-- https://github.com/siconos/siconos ![GitHub stars](https://img.shields.io/github/stars/siconos/siconos?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F03%2F11-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/siconos/siconos?style=flat)
+- https://github.com/siconos/siconos ![GitHub stars](https://img.shields.io/github/stars/siconos/siconos?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/siconos/siconos?style=flat)
 
 ### Open Dynamics Engine (ODE)
 歴史の長い剛体ダイナミクスライブラリ（C/C++、LGPL-2.1 以降または BSD）。ヒンジ／スライダ／ボールジョイント、衝突検出、摩擦に対応。
@@ -296,14 +302,14 @@ NLR（旧 NREL）の空力・サーボ・弾性風力タービンダイナミク
 ### WarpX / PIConGPU / Smilei
 エクサスケール電磁 PIC（WarpX）；GPU PIC（PIConGPU）；プラズマ PIC（Smilei）。
 
-- https://warpx.readthedocs.io/ — https://github.com/BLAST-WarpX/warpx ![GitHub stars](https://img.shields.io/github/stars/BLAST-WarpX/warpx?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/BLAST-WarpX/warpx?style=flat)
+- https://warpx.readthedocs.io/ — https://github.com/BLAST-WarpX/warpx ![GitHub stars](https://img.shields.io/github/stars/BLAST-WarpX/warpx?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/BLAST-WarpX/warpx?style=flat)
 - https://picongpu.readthedocs.io/ — https://github.com/ComputationalRadiationPhysics/picongpu ![GitHub stars](https://img.shields.io/github/stars/ComputationalRadiationPhysics/picongpu?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F12%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ComputationalRadiationPhysics/picongpu?style=flat)
 - https://smileipic.github.io/Smilei/ — https://github.com/SmileiPIC/Smilei ![GitHub stars](https://img.shields.io/github/stars/SmileiPIC/Smilei?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F06%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/SmileiPIC/Smilei?style=flat)
 
 ### HOOMD-blue / OpenMM
 ソフトマター向け GPU 加速 MD（HOOMD-blue）；高性能生体分子 MD ツールキット（OpenMM）。
 
-- https://glotzerlab.engin.umich.edu/hoomd-blue/ — https://github.com/glotzerlab/hoomd-blue ![GitHub stars](https://img.shields.io/github/stars/glotzerlab/hoomd-blue?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/glotzerlab/hoomd-blue?style=flat)
+- https://glotzerlab.engin.umich.edu/hoomd-blue/ — https://github.com/glotzerlab/hoomd-blue ![GitHub stars](https://img.shields.io/github/stars/glotzerlab/hoomd-blue?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/glotzerlab/hoomd-blue?style=flat)
 - https://openmm.org/ — https://github.com/openmm/openmm ![GitHub stars](https://img.shields.io/github/stars/openmm/openmm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F11-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/openmm/openmm?style=flat)
 
 ---
@@ -340,6 +346,12 @@ GetDP + Gmsh/ONELAB ワークフローによる連成 FEM 音響とマルチフ�
 - https://getdp.info/
 - https://onelab.info/
 
+### pyroomacoustics
+室内音響シミュレーション（鏡像法とレイトレーシング）とアレイ信号処理の Python パッケージ（MIT）。
+
+- https://pyroomacoustics.readthedocs.io/
+- https://github.com/LCAV/pyroomacoustics ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/LCAV/pyroomacoustics?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/LCAV/pyroomacoustics?style=flat)
+
 ---
 
 ## 電子回路／電磁界
@@ -359,19 +371,25 @@ Sandia による大規模並列・SPICE 互換の回路シミュレータ。大�
 ### Qucs-S / PySpice
 ngspice・Xyce・QucsatorRF を駆動する回路図入力＋シミュレーションの GUI フロントエンド（Qucs-S）；ngspice / Xyce を Python から操作してスクリプトで回路解析（PySpice。ドキュメントサイトは 2021 年以降更新なし）。
 
-- https://ra3xdh.github.io/ — https://github.com/ra3xdh/qucs_s ![GitHub stars](https://img.shields.io/github/stars/ra3xdh/qucs_s?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ra3xdh/qucs_s?style=flat)
+- https://ra3xdh.github.io/ — https://github.com/ra3xdh/qucs_s ![GitHub stars](https://img.shields.io/github/stars/ra3xdh/qucs_s?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ra3xdh/qucs_s?style=flat)
 - https://pyspice.fabrice-salvaire.fr/ — https://github.com/PySpice-org/PySpice ![GitHub stars](https://img.shields.io/github/stars/PySpice-org/PySpice?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/PySpice-org/PySpice?style=flat)
 
 ### openEMS / Meep
 FDTD 法による電磁界ソルバ — MATLAB/Octave/Python インタフェースでアンテナや基板・高周波構造を解析（openEMS）；Python スクリプトによるナノフォトニクス・汎用電磁界解析（Meep、MIT）。
 
 - https://www.openems.de/ — https://github.com/thliebig/openEMS-Project ![GitHub stars](https://img.shields.io/github/stars/thliebig/openEMS-Project?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/thliebig/openEMS-Project?style=flat)
-- https://meep.readthedocs.io/ — https://github.com/NanoComp/meep ![GitHub stars](https://img.shields.io/github/stars/NanoComp/meep?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/NanoComp/meep?style=flat)
+- https://meep.readthedocs.io/ — https://github.com/NanoComp/meep ![GitHub stars](https://img.shields.io/github/stars/NanoComp/meep?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F19-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/NanoComp/meep?style=flat)
 
 ### Palace
 AWS による計算電磁気学向け 3D 有限要素ソルバ（固有モード、周波数／時間領域、静電界、静磁界）。超伝導量子回路などに利用。MFEM ベース。
 
-- https://awslabs.github.io/palace/stable/ — https://github.com/awslabs/palace ![GitHub stars](https://img.shields.io/github/stars/awslabs/palace?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/awslabs/palace?style=flat)
+- https://awslabs.github.io/palace/stable/ — https://github.com/awslabs/palace ![GitHub stars](https://img.shields.io/github/stars/awslabs/palace?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/awslabs/palace?style=flat)
+
+### gprMax
+地中レーダ（GPR）、アンテナ、生体電磁気向けの FDTD 電磁波シミュレータ（Python、GPU 対応、GPL-3.0）。
+
+- https://www.gprmax.org/
+- https://github.com/gprMax/gprMax ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/gprMax/gprMax?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/gprMax/gprMax?style=flat)
 
 ---
 
@@ -395,7 +413,7 @@ OpenFOAM ツールボックス上の reacting／chemistry／combustion パッケ
 火災駆動の反応浮力流れ（CFD 節も参照）。
 
 - https://pages.nist.gov/fds-smv/
-- https://github.com/firemodels/fds ![GitHub stars](https://img.shields.io/github/stars/firemodels/fds?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/firemodels/fds?style=flat)
+- https://github.com/firemodels/fds ![GitHub stars](https://img.shields.io/github/stars/firemodels/fds?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/firemodels/fds?style=flat)
 
 ### PeleC / PeleLMeX / PelePhysics
 AMReX ベースの圧縮性／低マッハ反応流れソルバ（DOE エクサスケール燃焼スタック。現在は Pele Suite として公開）。
@@ -407,7 +425,7 @@ AMReX ベースの圧縮性／低マッハ反応流れソルバ（DOE エクサ�
 オープンソースの熱力学・輸送物性（反応流れワークフローの補助として有用）。
 
 - https://coolprop.org/
-- https://github.com/CoolProp/CoolProp ![GitHub stars](https://img.shields.io/github/stars/CoolProp/CoolProp?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/CoolProp/CoolProp?style=flat)
+- https://github.com/CoolProp/CoolProp ![GitHub stars](https://img.shields.io/github/stars/CoolProp/CoolProp?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/CoolProp/CoolProp?style=flat)
 
 ---
 
@@ -418,7 +436,7 @@ AMReX ベースの圧縮性／低マッハ反応流れソルバ（DOE エクサ�
 ### WRF / MPAS
 世界で最も広く使われるオープンな領域数値予報モデル（WRF、NCAR）；非構造ボロノイメッシュによる全球〜領域モデル（MPAS-Atmosphere、NCAR / LANL）。
 
-- https://www.mmm.ucar.edu/models/wrf — https://github.com/wrf-model/WRF ![GitHub stars](https://img.shields.io/github/stars/wrf-model/WRF?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/wrf-model/WRF?style=flat)
+- https://www.mmm.ucar.edu/models/wrf — https://github.com/wrf-model/WRF ![GitHub stars](https://img.shields.io/github/stars/wrf-model/WRF?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/wrf-model/WRF?style=flat)
 - https://mpas-dev.github.io/ — https://github.com/MPAS-Dev/MPAS-Model ![GitHub stars](https://img.shields.io/github/stars/MPAS-Dev/MPAS-Model?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/MPAS-Dev/MPAS-Model?style=flat)
 
 ### UFS Weather Model
@@ -437,18 +455,18 @@ DWD / MPI-M の正二十面体格子・非静力学の気象・気候モデル�
 大気・海洋・陸面・海氷を結合した気候シミュレーション向け地球システムモデル（CESM は NCAR、E3SM は米国 DOE）。
 
 - https://www.cesm.ucar.edu/ — https://github.com/ESCOMP/CESM ![GitHub stars](https://img.shields.io/github/stars/ESCOMP/CESM?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F06%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ESCOMP/CESM?style=flat)
-- https://e3sm.org/ — https://github.com/E3SM-Project/E3SM ![GitHub stars](https://img.shields.io/github/stars/E3SM-Project/E3SM?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/E3SM-Project/E3SM?style=flat)
+- https://e3sm.org/ — https://github.com/E3SM-Project/E3SM ![GitHub stars](https://img.shields.io/github/stars/E3SM-Project/E3SM?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/E3SM-Project/E3SM?style=flat)
 
 ### Oceananigans.jl
 CliMA による、CPU／GPU で動作する高速・柔軟な海洋流体力学（非静力学・静力学）向け Julia ライブラリ — LES、プロセス研究、CliMA 地球システムモデルの海洋コンポーネント（MIT）。
 
 - https://clima.github.io/OceananigansDocumentation/stable/
-- https://github.com/CliMA/Oceananigans.jl ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/CliMA/Oceananigans.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/CliMA/Oceananigans.jl?style=flat)
+- https://github.com/CliMA/Oceananigans.jl ![GitHub stars](https://img.shields.io/github/stars/CliMA/Oceananigans.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/CliMA/Oceananigans.jl?style=flat)
 
 ### Anemoi / AIFS
 ML 気象モデルの学習・実行のための ECMWF のフレームワーク（データセット、グラフ、モデル、学習、推論）。ECMWF の現業 AI 予報 AIFS はこれで構築（重みは CC BY 4.0）。
 
-- https://anemoi.readthedocs.io/ — https://github.com/ecmwf/anemoi-core ![GitHub stars](https://img.shields.io/github/stars/ecmwf/anemoi-core?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ecmwf/anemoi-core?style=flat)
+- https://anemoi.readthedocs.io/ — https://github.com/ecmwf/anemoi-core ![GitHub stars](https://img.shields.io/github/stars/ecmwf/anemoi-core?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ecmwf/anemoi-core?style=flat)
 - https://huggingface.co/ecmwf/aifs-single-1.1
 
 ### GraphCast / GenCast / NeuralGCM
@@ -460,7 +478,7 @@ Google DeepMind の ML 中期予報 — 決定論的な GraphCast とアンサ�
 ### Earth2Studio / Aurora / Pangu-Weather
 AI 気象・気候モデル（FourCastNet など）を実行する NVIDIA のフレームワーク；Microsoft の地球システム基盤モデル Aurora；Huawei の 3D Transformer 予報モデル Pangu-Weather。
 
-- https://nvidia.github.io/earth2studio/ — https://github.com/NVIDIA/earth2studio ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/earth2studio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/NVIDIA/earth2studio?style=flat)
+- https://nvidia.github.io/earth2studio/ — https://github.com/NVIDIA/earth2studio ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/earth2studio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/NVIDIA/earth2studio?style=flat)
 - https://microsoft.github.io/aurora/ — https://github.com/microsoft/aurora ![GitHub stars](https://img.shields.io/github/stars/microsoft/aurora?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F08%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/microsoft/aurora?style=flat)
 - https://github.com/198808xc/Pangu-Weather ![GitHub stars](https://img.shields.io/github/stars/198808xc/Pangu-Weather?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2023%2F02%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/198808xc/Pangu-Weather?style=flat)
 
@@ -495,7 +513,7 @@ Python の量子ツールボックス — 開放量子系、マスター方程�
 
 - https://nwchemgit.github.io/ — https://github.com/nwchemgit/nwchem ![GitHub stars](https://img.shields.io/github/stars/nwchemgit/nwchem?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F11%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/nwchemgit/nwchem?style=flat)
 - https://psicode.org/ — https://github.com/psi4/psi4 ![GitHub stars](https://img.shields.io/github/stars/psi4/psi4?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/psi4/psi4?style=flat)
-- https://pyscf.org/ — https://github.com/pyscf/pyscf ![GitHub stars](https://img.shields.io/github/stars/pyscf/pyscf?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pyscf/pyscf?style=flat)
+- https://pyscf.org/ — https://github.com/pyscf/pyscf ![GitHub stars](https://img.shields.io/github/stars/pyscf/pyscf?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pyscf/pyscf?style=flat)
 
 ### Yambo / BerkeleyGW / Octopus
 多体摂動論／GW-BSE（Yambo、BerkeleyGW）；実空間 TDDFT（Octopus）。
@@ -535,6 +553,12 @@ GPU 加速の疎行列反復ソルバ — NVIDIA の分散代数的マルチグ�
 - https://github.com/NVIDIA/AMGX ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/AMGX?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F12%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/NVIDIA/AMGX?style=flat)
 - https://gko-project.org/ — https://github.com/ginkgo-project/ginkgo ![GitHub stars](https://img.shields.io/github/stars/ginkgo-project/ginkgo?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F12%2F15-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ginkgo-project/ginkgo?style=flat)
 
+### AMGCL
+代数マルチグリッド法で大規模疎行列系を解くヘッダオンリー C++ ライブラリ。OpenMP / OpenCL / CUDA / MPI に対応（MIT）。
+
+- https://amgcl.readthedocs.io/
+- https://github.com/ddemidov/amgcl ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/ddemidov/amgcl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ddemidov/amgcl?style=flat)
+
 ### SuperLU / MUMPS / SuiteSparse
 疎行列直接ソルバ — SuperLU / SuperLU_DIST；MUMPS マルチフロンタル；SuiteSparse（UMFPACK、CHOLMOD、SPQR など）。
 
@@ -552,13 +576,13 @@ GPU 加速の疎行列反復ソルバ — NVIDIA の分散代数的マルチグ�
 シミュレーションコードを包む Sandia の最適化・UQ・モデル校正ツールキット。
 
 - https://dakota.sandia.gov/
-- https://github.com/snl-dakota/dakota ![GitHub stars](https://img.shields.io/github/stars/snl-dakota/dakota?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/snl-dakota/dakota?style=flat)
+- https://github.com/snl-dakota/dakota ![GitHub stars](https://img.shields.io/github/stars/snl-dakota/dakota?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/snl-dakota/dakota?style=flat)
 
 ### preCICE
 分離型マルチフィジックス（FSI、共役熱伝達）向け連成ライブラリ。OpenFOAM、CalculiX、Code_Aster、deal.II、FEniCS、SU2 などのアダプタあり。
 
 - https://precice.org/
-- https://github.com/precice/precice ![GitHub stars](https://img.shields.io/github/stars/precice/precice?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/precice/precice?style=flat)
+- https://github.com/precice/precice ![GitHub stars](https://img.shields.io/github/stars/precice/precice?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F11-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/precice/precice?style=flat)
 
 ---
 
@@ -609,9 +633,12 @@ PR と issue を歓迎。耐久性のある公式または GitHub URL、短い�
 
 [shvyac](https://github.com/shvyac) が管理しているキュレーションリストの一覧:
 
+- [awesome-ai-dev-tools](https://github.com/shvyac/awesome-ai-dev-tools) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-dev-tools?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-dev-tools?style=flat&label=%F0%9F%8D%B4)
 - [awesome-AI-Powered-Executive-Dashboards](https://github.com/shvyac/awesome-AI-Powered-Executive-Dashboards) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ai-tool-for-mechanical-engineering](https://github.com/shvyac/awesome-ai-tool-for-mechanical-engineering) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%F0%9F%8D%B4)
 - [awesome-audio-softwares](https://github.com/shvyac/awesome-audio-softwares) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-audio-softwares?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-audio-softwares?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-cae](https://github.com/shvyac/awesome-automotive-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-cae?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-todo-mcp?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-todo-mcp?style=flat&label=%F0%9F%8D%B4)
 - [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ballroom-dance?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ballroom-dance?style=flat&label=%F0%9F%8D%B4)
 - [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-cad-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-cad-cae?style=flat&label=%F0%9F%8D%B4)
@@ -634,3 +661,4 @@ PR と issue を歓迎。耐久性のある公式または GitHub URL、短い�
 - [awesome-redmine-ai](https://github.com/shvyac/awesome-redmine-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-redmine-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-redmine-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-requirements-system-ai](https://github.com/shvyac/awesome-requirements-system-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-requirements-system-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-requirements-system-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-trading-stock](https://github.com/shvyac/awesome-trading-stock) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-trading-stock?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-trading-stock?style=flat&label=%F0%9F%8D%B4)
+- [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-web-app-design?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-web-app-design?style=flat&label=%F0%9F%8D%B4)
