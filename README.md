@@ -143,6 +143,11 @@ MATLAB Helmholtz / acoustic BEM codes for 2D and 3D geometries.
 
 - https://openbem.dk/
 
+### Wavebody
+MIT-licensed Rust library and CLI for first-order radiation and wave excitation of a single rigid body in deep water, with WAMIT GDF input and Option 1 export.
+
+- https://github.com/cmccomb/wavebody
+
 ---
 
 ## CFD
