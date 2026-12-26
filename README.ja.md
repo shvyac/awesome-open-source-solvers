@@ -143,6 +143,11 @@ libMesh 上のマルチフィジックス環境（MOOSE）。GetDP は連成 FEM
 
 - https://openbem.dk/
 
+### Wavebody
+深水中の単一剛体について、一次の放射流体力係数と波浪強制力を計算する MIT ライセンスの Rust ライブラリと CLI。WAMIT GDF 形式の入力と Option 1 形式の出力に対応。
+
+- https://github.com/cmccomb/wavebody
+
 ---
 
 ## CFD
