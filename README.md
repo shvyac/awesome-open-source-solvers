@@ -108,6 +108,11 @@ Julia FEM toolbox with a high-level, math-like API for linear/nonlinear and mult
 - https://gridap.github.io/Gridap.jl/stable/ — https://github.com/gridap/Gridap.jl ![GitHub stars](https://img.shields.io/github/stars/gridap/Gridap.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/gridap/Gridap.jl?style=flat)
 - https://deepmodeling.github.io/jax-fem/ — https://github.com/deepmodeling/jax-fem ![GitHub stars](https://img.shields.io/github/stars/deepmodeling/jax-fem?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/deepmodeling/jax-fem?style=flat)
 
+### SolveTide
+Solve heat and elasticity problems on a CPU and inspect gradients (learned reuse policy disabled).
+
+- https://github.com/nazeeh111/SolveTide ![GitHub stars](https://img.shields.io/github/stars/nazeeh111/SolveTide?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/nazeeh111/SolveTide?style=flat)
+
 ### Kratos Multiphysics
 BSD-licensed C++/Python framework for parallel multi-disciplinary simulation — structures, fluids, DEM, FSI, and optimization applications.
 
