@@ -624,7 +624,7 @@ CFD/FEM 結果の科学可視化（ParaView、VTK）；大規模並列データ�
 
 ## 関連リスト
 
-- https://github.com/shvyac/awesome-cad-cae ![](https://shvyac.github.io/b/shvyac/awesome-cad-cae.svg) — CAD / CAE / EDA / フォーマット（より広いツールチェーン）
+- https://github.com/shvyac/awesome-cad-cam-cae ![](https://shvyac.github.io/b/shvyac/awesome-cad-cam-cae.svg) — CAD / CAE / EDA / フォーマット（より広いツールチェーン）
 - https://github.com/mlightcad/awesome-cad ![](https://shvyac.github.io/b/mlightcad/awesome-cad.svg) — オープンソース CAD ソフトウェアとライブラリ
 - https://github.com/kimimgo/awesome-ai-cae ![](https://shvyac.github.io/b/kimimgo/awesome-ai-cae.svg) — AI 呼び出し可能な CAE/CAD ツール
 - https://awesome.re/ — Awesome manifesto
@@ -633,7 +633,7 @@ CFD/FEM 結果の科学可視化（ParaView、VTK）；大規模並列データ�
 
 ## コントリビューション
 
-PR と issue を歓迎。耐久性のある公式または GitHub URL、短い説明、明確なカテゴリ適合を持つ**オープンソースソルバ**を優先。CAD のみのアプリは避け、[awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) へ誘導。EN と JA の README を同期すること。
+PR と issue を歓迎。耐久性のある公式または GitHub URL、短い説明、明確なカテゴリ適合を持つ**オープンソースソルバ**を優先。CAD のみのアプリは避け、[awesome-cad-cam-cae](https://github.com/shvyac/awesome-cad-cam-cae) へ誘導。EN と JA の README を同期すること。
 
 本リストのライセンス：可能な範囲でパブリックドメイン相当。リンク先プロジェクトは各々のライセンス（GPL、LGPL、BSD、Apache-2.0 など）を保持。
 
@@ -652,7 +652,7 @@ PR と issue を歓迎。耐久性のある公式または GitHub URL、短い�
 - [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![](https://shvyac.github.io/b/_/awesome-automotive-todo-mcp.svg)
 - [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![](https://shvyac.github.io/b/_/awesome-azure-ai-dynamics365-security.svg)
 - [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![](https://shvyac.github.io/b/_/awesome-ballroom-dance.svg)
-- [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![](https://shvyac.github.io/b/_/awesome-cad-cae.svg)
+- [awesome-cad-cam-cae](https://github.com/shvyac/awesome-cad-cam-cae) ![](https://shvyac.github.io/b/_/awesome-cad-cam-cae.svg)
 - [awesome-cms-ai](https://github.com/shvyac/awesome-cms-ai) ![](https://shvyac.github.io/b/_/awesome-cms-ai.svg)
 - [awesome-compute-cluster-ai](https://github.com/shvyac/awesome-compute-cluster-ai) ![](https://shvyac.github.io/b/_/awesome-compute-cluster-ai.svg)
 - [awesome-dashboards-visualization](https://github.com/shvyac/awesome-dashboards-visualization) ![](https://shvyac.github.io/b/_/awesome-dashboards-visualization.svg)
